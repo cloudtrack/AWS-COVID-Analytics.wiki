@@ -1,3 +1,5 @@
+## AWS Study
+[AWS service summary doc](https://docs.google.com/document/d/147a8ZvrE-LwE1qgEW8u49gf1i_PbjqxMXpUYnbd_eq0/edit?usp=sharing)
 
 ## Covid-19 dashboard examples:
 
